@@ -1,6 +1,6 @@
 @font-face {
     font-family: 'Samim-FD';
-    src: url('fonts/Samim-FD.woff') format('woff');
+    src: url('../fonts/Samim-FD.woff') format('woff');
 }
 
 * {
@@ -75,7 +75,7 @@ body {
     color: black;
     background-color: rgba(13, 184, 182, 0.91);
     padding: 10px 20px;
-    border-radius: 7px solid;
+    border-radius: 7px ;
     font-size: 15px;
     transition: all 0.3s ease;
 }
@@ -374,7 +374,7 @@ td {
 
 .AboutUs {
     display: grid;
-    grid-template-columns: repeat(2.1fr);
+    grid-template-columns: repeat(1,1fr);
     width: 800px;
     position: relative;
     right: 300px;
