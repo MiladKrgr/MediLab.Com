@@ -550,3 +550,281 @@ td {
     padding: 20px;
     font-weight: bolder;
 }
+
+/* Media Quries Responsive Design ..................................... */
+/* Mobile responsive styles — written with AI assistance and reviewed by me */
+/* این بخش از کد با کمک GPT-6 تولید شده و توسط توسعه‌دهنده پروژه بررسی و اصلاح گردیده است */
+
+html, body {
+    overflow-x: hidden;
+    max-width: 100%;
+}
+
+@media (max-width: 768px) {
+    .Item,
+    .itemintable,
+    .BoxText,
+    .About,
+    .About h1,
+    .About hr,
+    .Boximage,
+    .Container2 h1,
+    .Container2 hr,
+    .Detalis,
+    .Triangle,
+    .AboutUs,
+    .Container3 h2,
+    .Container3 hr,
+    .Contact,
+    .Footer {
+        position: static !important;
+        right: auto !important;
+        left: auto !important;
+        top: auto !important;
+        bottom: auto !important;
+        margin-right: auto !important;
+        margin-left: auto !important;
+    }
+
+    .Container,
+    .Container1,
+    .Container2,
+    .Container3,
+    .ContainerFooter
+    {
+        margin-top: 5rem;
+    }
+
+    .Nav-Bar {
+        position: relative;
+        height: auto;
+        padding: 10px 15px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .Logo {
+        display: none;
+    }
+
+    .Nav-Bar ul {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 0;
+        gap: 10px;
+    }
+
+    .Nav-Bar ul li {
+        right: 0;
+        margin-top: 0;
+        padding-left: 0;
+        font-size: 13px;
+    }
+
+    .Container {
+        height: auto;
+        min-height: 100vh;
+        padding-bottom: 40px;
+    }
+
+    .Header {
+        padding-top: 40px;
+        padding-inline: 15px;
+    }
+
+    .Header h1 {
+        font-size: 22px;
+        line-height: 1.4;
+    }
+
+    .Header p {
+        font-size: 13px;
+        line-height: 1.6;
+    }
+
+    .Container1 {
+        display: flex;
+        flex-direction: column;
+        grid-template-columns: none;
+        grid-template-rows: none;
+        padding: 15px;
+        gap: 20px;
+        
+    }
+
+    .Item {
+        padding: 10px;
+    }
+
+    .Item {
+        color: #fff;
+    }
+
+    .Table {
+        display: flex;
+        flex-direction: column;
+        grid-template-columns: none;
+        grid-template-rows: none;
+        margin: 10px auto;
+        padding: 0 15px;
+        width: 100%;
+    }
+
+    .itemintable {
+        width: 100%;
+        min-height: 180px;
+        padding: 15px;
+    }
+
+    .itemintable a {
+        position: static !important;   
+        display: inline-block;
+        margin-top: 15px; 
+    }
+
+    td {
+        padding: 8px 12px;
+    }
+
+    .BoxText {
+        display: flex;
+        flex-direction: column;
+        grid-template-columns: none;
+        width: 100%;
+        padding: 15px;
+        gap: 20px;
+    }
+
+    .iteminboxtext {
+        width: 100%;
+    }
+
+    .About {
+        padding: 20px 15px;
+    }
+
+    .About h1,
+    .About hr {
+        text-align: center;
+        margin-inline: auto;
+    }
+
+    .Boximage {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+        gap: 20px;
+    }
+
+    .Image {
+        width: 100%;
+        max-width: 300px;
+        height: auto;
+        padding-bottom: 15px;
+    }
+
+    .Image img {
+        width: 100%;
+        height: auto;
+    }
+
+    .Image li {
+        right: 0;
+    }
+
+    .Container2 {
+        padding: 20px 15px;
+    }
+
+    .Container2 h1,
+    .Container2 hr {
+        text-align: center;
+        margin-inline: auto;
+    }
+
+    .TestImonial {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+        gap: 25px;
+    }
+
+    .Detalis {
+        width: 100%;
+        max-width: 320px;
+    }
+
+    .Triangle {
+        display: none;
+    }
+
+    .AboutUs {
+        width: 100%;
+        padding: 25px 15px;
+        text-align: center;
+    }
+
+    .AboutUs p {
+        width: 100%;
+    }
+
+    .Container3 {
+        padding: 20px 15px;
+    }
+
+    .Container3 h2,
+    .Container3 hr {
+        text-align: center;
+        margin-inline: auto;
+    }
+
+    .Contact {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        gap: 20px;
+    }
+
+    .ContactForm,
+    .ContactInfo,
+    .ContactIcon {
+        width: 100%;
+    }
+
+    .ContactForm input,
+    .ContactForm textarea {
+        width: 100% !important;
+        max-width: 100%;
+    }
+
+    .ContactIcon ul {
+        margin-top: 20px;
+        padding: 0;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .Footer {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        padding: 20px 15px;
+        text-align: center;
+        gap: 25px;
+    }
+
+    .FooterAbout p {
+        width: 100%;
+    }
+
+    .Copy hr {
+        margin: 15px 0;
+    }
+}
+
