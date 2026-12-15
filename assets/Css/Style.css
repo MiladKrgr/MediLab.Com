@@ -75,7 +75,7 @@ body {
     color: black;
     background-color: rgba(13, 184, 182, 0.91);
     padding: 10px 20px;
-    border-radius: 7px ;
+    border-radius: 7px;
     font-size: 15px;
     transition: all 0.3s ease;
 }
@@ -374,7 +374,7 @@ td {
 
 .AboutUs {
     display: grid;
-    grid-template-columns: repeat(1,1fr);
+    grid-template-columns: repeat(1, 1fr);
     width: 800px;
     position: relative;
     right: 300px;
@@ -555,12 +555,14 @@ td {
 /* Mobile responsive styles — written with AI assistance and reviewed by me */
 /* این بخش از کد با کمک GPT-6 تولید شده و توسط توسعه‌دهنده پروژه بررسی و اصلاح گردیده است */
 
-html, body {
+html,
+body {
     overflow-x: hidden;
     max-width: 100%;
 }
 
 @media (max-width: 768px) {
+
     .Item,
     .itemintable,
     .BoxText,
@@ -586,13 +588,35 @@ html, body {
         margin-left: auto !important;
     }
 
-    .Container,
+
     .Container1,
+    .BoxText,
     .Container2,
     .Container3,
-    .ContainerFooter
-    {
+    .ContainerFooter {
         margin-top: 5rem;
+    }
+
+    .Boximage h2,
+    .Boximage p,
+    .Boximage a {
+        color: #fff;
+        text-align: center;
+    }
+
+    .Image ul {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 12px;
+        padding: 0;
+        margin: 10px 0;
+    }
+
+    .Image li {
+        display: inline-block;
+        padding: 0;
+        position: static;
     }
 
     .Nav-Bar {
@@ -641,30 +665,39 @@ html, body {
     }
 
     .Header p {
+        width: 100%;
+        max-width: 45ch;
         font-size: 13px;
         line-height: 1.6;
+        margin-inline: auto;
     }
 
-    .Container1 {
+        .Container1 {
         display: flex;
         flex-direction: column;
-        grid-template-columns: none;
-        grid-template-rows: none;
-        padding: 15px;
-        gap: 20px;
-        
+        width: 100%;
+        padding: 20px 15px;
+        gap: 25px;
     }
 
     .Item {
-        padding: 10px;
+        width: 100%;
+        text-align: right;      
+        padding: 10px 0;
     }
 
-    .Item {
-        color: #fff;
+    .Item hr {
+        margin: 15px 0; 
+    }
+
+    .Item h4, 
+    .Item p {
+        color: #fff !important;
+        text-align: right;
     }
 
     .Table {
-        display: flex;
+        display: grid;
         flex-direction: column;
         grid-template-columns: none;
         grid-template-rows: none;
@@ -680,9 +713,9 @@ html, body {
     }
 
     .itemintable a {
-        position: static !important;   
+        position: static !important;
         display: inline-block;
-        margin-top: 15px; 
+        margin-top: 15px;
     }
 
     td {
@@ -700,10 +733,12 @@ html, body {
 
     .iteminboxtext {
         width: 100%;
+        color: #fff;
     }
 
     .About {
         padding: 20px 15px;
+        color: #fff;
     }
 
     .About h1,
@@ -827,4 +862,3 @@ html, body {
         margin: 15px 0;
     }
 }
-
