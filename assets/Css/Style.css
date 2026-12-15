@@ -810,6 +810,7 @@ body {
 
     .Container3 {
         padding: 20px 15px;
+        color: #fff;
     }
 
     .Container3 h2,
@@ -829,6 +830,11 @@ body {
     .ContactInfo,
     .ContactIcon {
         width: 100%;
+        color: #fff;
+    }
+
+    .ContactInfo p {
+        color: #fff;
     }
 
     .ContactForm input,
