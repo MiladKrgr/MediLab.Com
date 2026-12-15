@@ -505,15 +505,45 @@ td {
     padding: 30px 0px 0px 10px;
 }
 
-.FooterIcon li {
-    list-style-type: none;
-    display: inline;
-    color: #fff;
-    background-color: #e74C3C;
-    padding: 15px;
-    position: relative;
-    top: 20px;
+.FooterIcon{
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
 }
+
+ .FooterIcon ul {
+    list-style-type: none;
+    display: flex;
+    gap: 12px;
+    padding: 0;
+    margin-top: 15px;
+ }
+
+ .FooterIcon ul li a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff ;
+    background-color: #2ca58d ;
+    width: 50px;
+    height: 50px;
+    margin: 10px;
+    padding: 15px;
+    font-size: 25px;
+    text-decoration: none;
+    border-radius: 50%;
+    transition: all 0.3s ease ;
+    outline: 2px solid transparent;
+    outline-offset: 0px;
+ }
+
+ .FooterIcon ul li a:hover {
+    outline: 2px solid #2ca58d;
+    outline-offset: 4px;
+     transform: translateY(-2px);
+ }
 
 .FooterLink li {
     list-style-type: none;
