@@ -503,17 +503,30 @@ td {
     box-shadow: 3px 1px 15px 7px rgba(13, 70, 83, 0.78);
 }
 
-.ContactForm a {
+.ContactForm button {
     background-color: #0cb8b6;
     color: #fff;
     padding: 9px;
     text-decoration: none;
-    transition: all 0.3s ease;
+    border: none;
+    font-size: 15px;
+    cursor: pointer;
+    outline: 2px solid transparent;
+    outline-offset: 0px;
+    transition: color 0.3s ease, outline-color 0.3s ease,
+        outline-offset 0.3s ease;
 }
 
-.ContactForm a:hover {
-    color: rgb(255, 255, 255);
-    background-color: rgba(13, 70, 83, 0.78);
+
+.ContactForm button:hover {
+    color: #fff;
+    outline-color: #2ca58d;
+    outline-offset: 4px;
+}
+
+.ContactForm button:focus-visible {
+    outline-color: #176b69;
+    outline-offset: 4px;
 }
 
 .ContactInfo p {
